@@ -1,0 +1,3 @@
+feature,decision,reason
+Destination Port,DROP,identifier / address / port / time field (leakage-prone)
+Subflow Fwd Bytes,DROP,exact duplicate of another column
